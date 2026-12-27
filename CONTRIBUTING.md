@@ -8,7 +8,7 @@ Thanks for your interest in contributing!
   Tools like [`nvm`](https://github.com/nvm-sh/nvm), [`fnm`](https://github.com/Schniz/fnm),
   [`asdf`](https://asdf-vm.com/), or [`mise`](https://mise.jdx.dev/) read this file
   automatically.
-- [`cosign`](https://docs.sigstore.dev/cosign/installation/) — only required if you
+- [`cosign`](https://docs.sigstore.dev/cosign/system_config/installation/) — only required if you
   want to run the signature-verification integration tests locally.
 
 ## Setup
